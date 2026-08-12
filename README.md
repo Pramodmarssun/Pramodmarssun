@@ -4,32 +4,28 @@
 
 # Hi, I'm Pramod M 👋
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=24\&pause=1000\&center=true\&vCenter=true\&width=850\&lines=SDET+%7C+Test+Automation+Engineer;Playwright+%7C+End-to-End+Automation;AI+Coding+Agents+%7C+Agentic+Workflows;Quality+Engineering+%7C+Reliable+Software)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=24\&pause=1000\&center=true\&vCenter=true\&width=900\&lines=SDET+%7C+Test+Automation+Engineer;Playwright+%7C+Quality+Engineering;Full-Stack+Builder;AI+Coding+Agents+%7C+Agentic+Workflows;Building+%E2%80%A2+Testing+%E2%80%A2+Automating+%E2%80%A2+Improving)](https://git.io/typing-svg)
 
-### Building reliable automation, improving software quality, and engineering faster with AI.
+### Test Automation • Full-Stack Development • AI-Assisted Engineering
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/pramod-m-520215189/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Pramod%20M-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/pramod-m-520215189/)
 [![GitHub](https://img.shields.io/badge/GitHub-Pramodmarssun-181717?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/Pramodmarssun)
 
 </div>
 
 ---
 
-## 🚀 About Me
+## 👨‍💻 About Me
 
-I'm a **Test Automation Engineer / SDET** focused on building reliable, maintainable, and scalable automated testing solutions.
+I'm a **Test Automation Engineer / SDET** focused on building reliable, maintainable, and scalable software.
 
-🧪 Building end-to-end automation using **Playwright**
+My professional work includes **Playwright-based automation, end-to-end testing, regression testing, debugging, test framework development, and Quality Engineering**.
 
-🤖 Experienced with **AI Coding Agents and agentic development workflows** for coding, test generation, debugging, refactoring, and problem-solving
+I also build software beyond testing. My personal project **MoneyInRedAndGreen** is a full-stack application that I am designing and developing end-to-end.
 
-🔍 Focused on **Quality Engineering, regression testing, debugging, and test reliability**
+🤖 I actively use **AI Coding Agents and agentic development workflows** as engineering collaborators for development, debugging, testing, refactoring, architecture discussions, and automation.
 
-⚙️ Interested in improving testing through **automation, APIs, CI/CD, and AI-assisted engineering**
-
-💼 Working in **QA Automation since 2022**
-
-☁️ Technical background since **2017** across networking, systems, Microsoft Azure, Intune, endpoint management, and IT infrastructure
+I also bring a strong technical foundation in **networking, system administration, Microsoft Azure, Microsoft Intune, endpoint management, and infrastructure troubleshooting**.
 
 ---
 
@@ -48,30 +44,77 @@ I'm a **Test Automation Engineer / SDET** focused on building reliable, maintain
 * Playwright-based end-to-end automation
 * Test framework development and maintenance
 * Functional and regression testing
-* Test reliability and reusable automation
+* Reusable and maintainable test automation
 * Debugging and root-cause analysis
 * Software quality improvement
+* Test reliability
 * Automation workflow optimization
+
+---
+
+## 🚀 Featured Project
+
+### 💰 MoneyInRedAndGreen
+
+A **full-stack application** that I am designing and developing end-to-end.
+
+This project demonstrates my ability to work beyond test automation and build complete software systems across **frontend, backend, APIs, business logic, architecture, debugging, testing, and continuous improvement**.
+
+### What I Own
+
+* Product planning and technical decisions
+* Full-stack application development
+* Frontend and backend implementation
+* Application architecture
+* API integration
+* Data and business logic
+* Debugging and root-cause analysis
+* Testing and quality engineering
+* Refactoring and maintainability
+* Git-based development workflow
+
+### 🤖 AI-Native Development
+
+I use **AI Coding Agents as engineering collaborators** throughout the development lifecycle for:
+
+* Feature development
+* Exploring implementation approaches
+* Code generation
+* Refactoring
+* Debugging complex problems
+* Test generation
+* Code review assistance
+* Architecture discussions
+* Documentation
+* Repetitive engineering automation
+
+I remain responsible for the **requirements, architecture, technical decisions, validation, integration, testing, and final implementation**.
+
+➡️ **[Explore MoneyInRedAndGreen](https://github.com/Pramodmarssun/MoneyInRedAndGreen)**
 
 ---
 
 ## 🤖 AI-Assisted Engineering
 
-AI is a core part of how I work, not just a tool I experiment with.
+AI is an important part of my engineering workflow.
 
-I use **AI Coding Agents and agentic workflows** for:
+I use AI Coding Agents to help me:
 
-* Test generation
-* Code generation
-* Debugging
-* Root-cause investigation
-* Refactoring
-* Code review assistance
-* Automation workflow improvement
-* Faster technical problem-solving
-* Repetitive engineering task automation
+```text
+💡 Explore solutions
+💻 Build features
+🧪 Generate and improve tests
+🐛 Debug problems
+♻️ Refactor code
+🔎 Review implementations
+📚 Improve documentation
+🏗️ Discuss architecture
+⚡ Automate repetitive engineering work
+```
 
-> My focus is combining **Automation Engineering + Quality Engineering + AI** to build faster and more reliable software delivery workflows.
+My goal is not simply to generate code with AI.
+
+My focus is using AI agents effectively while maintaining ownership of **engineering decisions, correctness, testing, architecture, and software quality**.
 
 ---
 
@@ -79,23 +122,27 @@ I use **AI Coding Agents and agentic workflows** for:
 
 <p align="center">
 
-[![My Skills](https://skillicons.dev/icons?i=git,github,azure,windows\&theme=dark)](https://skillicons.dev)
+<img src="https://skillicons.dev/icons?i=git,github,azure,windows&theme=dark" />
 
 </p>
 
 ### Core
 
-`Playwright` · `Test Automation` · `Git` · `GitHub` · `Quality Engineering` · `AI Coding Agents`
+`Playwright` • `Test Automation` • `Quality Engineering` • `Git` • `GitHub` • `AI Coding Agents`
 
-### Current Engineering Focus
+### Development & Engineering Focus
 
-`TypeScript` · `API Automation` · `CI/CD` · `GitHub Actions` · `Docker` · `Agentic Workflows`
+`Full-Stack Development` • `API Testing` • `CI/CD` • `Agentic Workflows` • `Software Architecture`
+
+### Currently Expanding
+
+`TypeScript` • `API Automation` • `GitHub Actions` • `Docker` • `Advanced SDET Practices`
 
 ---
 
 ## 💻 Technical Foundation
 
-Before moving deeper into Test Automation and Quality Engineering, I built a strong infrastructure background across:
+Before moving deeper into Test Automation and software development, I built experience across:
 
 * Microsoft Azure
 * Microsoft Intune
@@ -103,9 +150,10 @@ Before moving deeper into Test Automation and Quality Engineering, I built a str
 * System Administration
 * Network Administration
 * Microsoft Technologies
-* Infrastructure Troubleshooting
+* IT Infrastructure
+* Technical Troubleshooting
 
-This experience helps me understand software beyond the test layer — including the environments, systems, endpoints, and infrastructure applications depend on.
+This background gives me a broader understanding of software systems beyond only the application or testing layer.
 
 ---
 
@@ -119,51 +167,70 @@ This experience helps me understand software beyond the test layer — including
 
 </div>
 
-> 💡 A significant part of my professional development work is in private organization repositories, so my contribution activity may represent my work better than my public repository count.
+> 💡 A significant part of my professional development work happens in private organization repositories. My GitHub contribution activity therefore represents more of my professional work than my public repository count alone.
 
 ---
 
 ## 🎯 Current Focus
 
 ```text
-🧪 Playwright Automation
-🤖 AI Coding Agents
+🧪 Playwright & Test Automation
 ⚙️ SDET & Quality Engineering
+💻 Full-Stack Development
+🤖 AI Coding Agents
+🧠 Agentic Engineering Workflows
 🌐 API Automation
 🔄 CI/CD
-💻 TypeScript
-🚀 Agentic Engineering Workflows
+🚀 Building MoneyInRedAndGreen
 ```
 
 ---
 
-## 📌 Portfolio
+## 📌 Featured Work
 
-Check out my **pinned repositories** below for selected public projects.
+### 💰 MoneyInRedAndGreen
 
-Professional contributions also include private organization repositories that are represented in my GitHub contribution activity.
+Full-stack product development and AI-assisted engineering.
+
+➡️ [View Repository](https://github.com/Pramodmarssun/MoneyInRedAndGreen)
+
+### 🧪 Professional Automation Work
+
+My professional contributions include work on automation and engineering projects in private organization repositories.
+
+These contributions are represented in my GitHub activity while respecting the privacy of company source code.
+
+---
+
+## 🌱 What I'm Building Toward
+
+I am continuously strengthening my skills across:
+
+* SDET / Test Automation Engineering
+* Playwright Automation
+* Full-Stack Development
+* Quality Engineering
+* API Automation
+* AI-Assisted Software Engineering
+* Agentic Development Workflows
+* CI/CD
+* Software Architecture
+* Reliable and maintainable automation
 
 ---
 
 ## 🤝 Let's Connect
 
-I'm interested in:
+I'm interested in opportunities and conversations around:
 
-* SDET / Test Automation Engineering
-* Playwright Automation
-* Quality Engineering
-* AI-Assisted Testing
-* Agentic Software Development
-* Automation Framework Engineering
+**SDET • Test Automation • Playwright • Quality Engineering • Full-Stack Development • AI Coding Agents • Agentic Engineering**
 
 <div align="center">
 
-### Connect with me on LinkedIn
+[![LinkedIn](https://img.shields.io/badge/Connect%20with%20me%20on-LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/pramod-m-520215189/)
 
-[![LinkedIn](https://img.shields.io/badge/Pramod%20M-LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/pramod-m-520215189/)
+<br/>
 
----
-
-### ⚡ Automate with purpose. Test with confidence. Ship with quality.
+### ⚡ Build intelligently. Automate reliably. Test with confidence. Ship with quality.
 
 </div>
